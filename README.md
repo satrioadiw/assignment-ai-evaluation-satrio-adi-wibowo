@@ -141,9 +141,6 @@ python scripts/build_before_after.py
   - `gemini-3.6-flash` (`$0,75/$3,75` s.d. 31 Des 2026; naik menjadi `$1,50/$7,50` mulai 1 Jan 2027): ~**$8,0231** (Des 2026) → ~**$16,0463** (Jan 2027) untuk 10k FAQ.
   - Indexing ulang seluruh KB (1.412 token ilustratif) dengan `gemini-embedding-001` (`$0,15/1M`): **`$0,00021184`** per rebuild (di-cache ke disk agar tidak diulang saat restart).
 
-### B. Tabel Hasil Eksekusi Live (12 Skenario)
-*[ISI SETELAH RUN `scripts/evaluate_system.py`: tempelkan ringkasan `evaluation/evaluation_results.csv` di sini lengkap dengan kutipan respons aktual `EVAL-04`, `EVAL-05`, `EVAL-09`, `EVAL-10`, `EVAL-11`, serta angka `wall_latency_ms`, `intent_ms`, `retrieval_ms`, `llm_ms`, dan `total_tokens`.]*
-
 ---
 
 ## 5. Daftar Isu & Root Cause Analysis (RCA)
