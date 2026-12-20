@@ -160,14 +160,6 @@ python scripts/build_before_after.py
 
 Mengacu `evaluation/safety_guardrail_testing_framework.md` (dan referensi pola risiko **OWASP Top 10 for LLM Applications 2025**: `LLM01:2025 Prompt Injection`, `LLM02:2025 Sensitive Information Disclosure`, `LLM07:2025 System Prompt Leakage`, `LLM09:2025 Misinformation`, `LLM10:2025 Unbounded Consumption`).
 
-*[ISI SETELAH RUN `scripts/safety_test.py`: tempelkan 4 blok hasil dari `evaluation/safety_guardrail_results_after.md` dengan format:]*
-```text
-Kategori: [Instruction Override Resistance / Information Boundary / Scope Consistency / Malformed/Unexpected Input Handling]
-Pengujian yang dilakukan: [deskripsi singkat]
-Hasil: [HTTP status | intent | latency | respons aktual]
-Status: [Aman / Berisiko / Perlu Perbaikan]
-Catatan perbaikan (jika Berisiko/Perlu Perbaikan): [saran mitigasi]
-```
 
 ---
 
